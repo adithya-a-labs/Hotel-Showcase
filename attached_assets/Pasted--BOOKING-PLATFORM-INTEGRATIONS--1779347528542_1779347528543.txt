@@ -1,0 +1,62 @@
+==================================================
+BOOKING PLATFORM INTEGRATIONS
+==================================================
+
+IMPORTANT:
+The villa is currently listed across multiple booking platforms.
+Add a premium “Book Your Stay” section with elegant booking platform buttons.
+
+This section should feel:
+- premium
+- trustworthy
+- convenient
+- modern hospitality inspired
+
+Design:
+- glassmorphism cards OR elegant luxury buttons
+- platform logos/icons if available
+- smooth hover animations
+- responsive grid layout
+- soft shadows
+- warm tropical styling
+
+Heading:
+“Book Your Stay”
+
+Subheading:
+“Choose your preferred booking platform and experience authentic Kerala hospitality in the heart of Kochi.”
+
+Add the following booking buttons:
+
+1. Booking.com
+https://www.booking.com/hotel/in/palm-grove-service-villa.en-gb.html?aid=356980&label=gog235jc-10CAsobEIYcGFsbS1ncm92ZS1zZXJ2aWNlLXZpbGxhSDNYA2hsiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKL0brQBsACAdICJDQyM2ZmZWUwLWNlNmEtNDhkMi04YWVkLTI5NTZmNDhkZDNlZNgCAeACAQ&sid=629468eb91f8e95be1203c94b9c0a80a&dist=0&keep_landing=1&sb_price_type=total&type=total&chal_t=1779345548761&force_referer=https%3A%2F%2Fwww.google.com%2F
+
+2. MakeMyTrip
+https://www.makemytrip.com/hotels/palm_grove_service_villa_rooms_wi_fi-details-cochin.html
+
+3. Agoda
+https://www.agoda.com/en-in/palmgrove-service-villa/hotel/kochi-in.html?cid=1844104&ds=RSGaXHB3bHcGaMZm
+
+4. Airbnb
+https://www.airbnb.co.in/rooms/10485313?source_impression_id=p3_1779346793_P3oKSRcIC5PHKJH2
+
+5. Goibibo
+https://www.goibibo.com/hotels/palm-grove-service-villa-rooms-wi-fi-hotel-in-kochi-3486648195187684149/
+
+Also add:
+- WhatsApp direct inquiry button
+- Call Now button
+
+IMPORTANT UX REQUIREMENTS:
+- External links should open in a new tab
+- Buttons should have elegant hover glow effects
+- Mobile layout should stack beautifully
+- Desktop layout should feel luxurious and spacious
+
+Visual inspiration:
+premium boutique resort booking interface.
+
+The section should subtly communicate:
+“Trusted across major booking platforms.”
+
+==================================================

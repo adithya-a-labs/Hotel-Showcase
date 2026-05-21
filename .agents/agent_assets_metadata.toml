@@ -1,0 +1,92 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "5qAHvxv2zIFgbyDx4cERh"
+uri = "file://artifacts/palm-grove/src/assets/hero.png"
+type = "image"
+title = "Aerial view of Kerala villa"
+
+[[generated]]
+id = "-hMC74GM3Xp-g1RE_37mS"
+uri = "file://artifacts/palm-grove/src/assets/about.png"
+type = "image"
+title = "Tropical garden courtyard"
+
+[[generated]]
+id = "jYEc3uQwF1lt5t8wJGc_S"
+uri = "file://artifacts/palm-grove/src/assets/gallery-1.png"
+type = "image"
+title = "Villa exterior golden hour"
+
+[[generated]]
+id = "Bz5iYpP1wXbDDCHXlk-_K"
+uri = "file://artifacts/palm-grove/src/assets/gallery-2.png"
+type = "image"
+title = "Green garden pathway"
+
+[[generated]]
+id = "B_a9K2G6dnBTdMMRhJA6F"
+uri = "file://artifacts/palm-grove/src/assets/gallery-3.png"
+type = "image"
+title = "Wooden interior bedroom"
+
+[[generated]]
+id = "5C6GpIfNoLnyPneXZSTO2"
+uri = "file://artifacts/palm-grove/src/assets/gallery-4.png"
+type = "image"
+title = "Rooftop terrace views"
+
+[[generated]]
+id = "QhHENXxLk39OzXWx779Qi"
+uri = "file://artifacts/palm-grove/src/assets/gallery-5.png"
+type = "image"
+title = "Tropical garden plants"
+
+[[generated]]
+id = "9-e1VkbRL2W8eofYcTJ8D"
+uri = "file://artifacts/palm-grove/src/assets/gallery-6.png"
+type = "image"
+title = "Wooden carved details"
+
+[[generated]]
+id = "xbOUnP6FEp-YZSWkGCgKD"
+uri = "file://artifacts/palm-grove/src/assets/gallery-7.png"
+type = "image"
+title = "Serene seating area"
+
+[[generated]]
+id = "cfGWJWO7hRf_Rn2vSxDES"
+uri = "file://artifacts/palm-grove/src/assets/gallery-8.png"
+type = "image"
+title = "Misty morning courtyard"
+
+[[generated]]
+id = "4nLUoUoA2A0Vl_Snoh1jX"
+uri = "file://artifacts/palm-grove/src/assets/room-1.png"
+type = "image"
+title = "Premium double bedroom"
+
+[[generated]]
+id = "YcArkWctXGw8tD4mN9Uuh"
+uri = "file://artifacts/palm-grove/src/assets/room-2.png"
+type = "image"
+title = "Cozy double bedroom"
+
+[[generated]]
+id = "NQWXgccOdxbUdsWamojsd"
+uri = "file://artifacts/palm-grove/src/assets/room-3.png"
+type = "image"
+title = "Spacious triple bedroom"
+
+[[generated]]
+id = "xFic6tzRfT3_x8VyL9v6m"
+uri = "file://artifacts/palm-grove/src/assets/host.png"
+type = "image"
+title = "Warm smiling host"
+
+[[generated]]
+id = "3aFJ25gNcKhWdLkw6ZGbQ"
+uri = "file://artifacts/palm-grove/src/assets/cta.png"
+type = "image"
+title = "Dramatic aerial dusk"
