@@ -1,0 +1,456 @@
+Build a stunning premium hospitality website for a Kerala heritage stay called “Palm Grove Service Villa” located in Edappally, Kochi, India.
+
+IMPORTANT:
+This is NOT a generic hotel website.
+The design must feel like:
+- a peaceful tropical Kerala retreat
+- boutique heritage hospitality
+- calm, elegant, artsy, cultural, premium
+- modern luxury blended with authentic Kerala soul
+
+The emotional atmosphere should feel:
+- warm
+- tropical
+- serene
+- rooted in Kerala culture
+- peaceful despite being in the heart of the city
+
+The website should emotionally communicate:
+“A peaceful Kerala retreat in the heart of Kochi.”
+
+==================================================
+TECH STACK
+==================================================
+
+Use:
+- Next.js
+- Tailwind CSS
+- Framer Motion for animations
+- Lucide icons
+- Responsive mobile-first design
+- Modern smooth scrolling
+- Fast-loading optimized images
+- Elegant hover animations
+- Fully responsive across all screen sizes
+
+Use high-end hospitality UI/UX design principles.
+
+==================================================
+DESIGN LANGUAGE
+==================================================
+
+The website should look like a premium boutique Kerala retreat.
+
+DO NOT:
+- make it look like a cheap hotel site
+- use generic travel templates
+- use bright touristy colors
+- clutter the UI
+- make it corporate
+- use flashy startup gradients
+
+Instead:
+- use whitespace generously
+- large cinematic imagery
+- refined typography
+- calm transitions
+- earthy colors
+- cultural elegance
+- immersive visual storytelling
+
+==================================================
+COLOR PALETTE
+==================================================
+
+Primary Dark Green:
+#1F3A2E
+
+Warm Beige:
+#E8DCCB
+
+Off White:
+#F8F5F0
+
+Wood Brown:
+#4A3428
+
+Muted Gold Accent:
+#B08D57
+
+Use soft shadows and layered depth.
+
+==================================================
+TYPOGRAPHY
+==================================================
+
+Headings:
+- Playfair Display OR Cormorant Garamond
+
+Body:
+- Inter OR Manrope
+
+Typography should feel:
+- elegant
+- premium
+- editorial
+- luxury hospitality inspired
+
+==================================================
+KERALA CULTURAL ELEMENTS
+==================================================
+
+VERY IMPORTANT:
+The website must subtly incorporate Kerala cultural identity.
+
+Use:
+- minimal Kathakali line-art illustrations
+- coconut leaf patterns
+- tropical foliage
+- Kerala mural-inspired dividers
+- elegant heritage motifs
+- traditional artistic accents
+- Kerala-inspired visual storytelling
+
+DO NOT:
+- use cheesy clipart
+- overload the interface
+- make it feel touristy or tacky
+
+The Kerala elements should feel:
+minimal,
+artistic,
+premium,
+editorial,
+and elegant.
+
+Possible uses:
+- subtle decorative corners
+- section dividers
+- footer artwork
+- floating tropical accents
+- artistic overlays
+
+==================================================
+WEBSITE STRUCTURE
+==================================================
+
+==================================================
+SECTION 1 — HERO
+==================================================
+
+Create a full-screen cinematic hero section.
+
+Use:
+- large tropical villa exterior image
+- dark gradient overlay
+- subtle animated palm leaves
+- atmospheric premium feel
+
+Top navbar:
+- transparent initially
+- glassmorphism blur on scroll
+- elegant typography
+
+Navbar items:
+- Home
+- Rooms
+- Gallery
+- Experiences
+- Explore Kochi
+- Contact
+
+Hero Content:
+
+Small top label:
+“Traditional Kerala Hospitality”
+
+Main Heading:
+“Palm Grove Service Villa”
+
+Subheading:
+“A peaceful Kerala retreat in the heart of Kochi.”
+
+Buttons:
+- Book Your Stay
+- Explore The Villa
+
+Add:
+- smooth fade-in animations
+- floating tropical ambient elements
+- subtle Kerala artistic motifs
+
+Bottom scroll indicator animation.
+
+==================================================
+SECTION 2 — TRUST / QUICK INFO BAR
+==================================================
+
+Elegant horizontal strip with soft background.
+
+Display:
+⭐ Rated 8.3 by Guests
+📍 Edappally, Kochi
+🚇 600m from Metro
+🛍️ 500m from Lulu Mall
+🧘 Morning Yoga Sessions
+
+Use premium minimal cards/icons.
+
+==================================================
+SECTION 3 — ABOUT / EXPERIENCE
+==================================================
+
+Two-column editorial layout.
+
+LEFT:
+Text content.
+
+RIGHT:
+Beautiful image of villa/garden/interior.
+
+Heading:
+“Rooted in Kerala Hospitality”
+
+Text:
+“Surrounded by lush greenery and inspired by traditional Kerala charm, Palm Grove Service Villa offers a peaceful stay experience while remaining connected to the vibrant energy of Kochi.”
+
+Add:
+- elegant typography
+- slow fade animations
+- layered image composition
+
+==================================================
+SECTION 4 — SIGNATURE EXPERIENCES
+==================================================
+
+Create premium experience cards.
+
+Experiences:
+- Tropical Garden Living
+- Morning Yoga Sessions
+- Traditional Kerala Architecture
+- Peaceful Family Stay
+- Prime City Connectivity
+- Authentic Kerala Atmosphere
+
+Cards should:
+- animate softly on hover
+- include elegant icons
+- have subtle cultural accents
+
+==================================================
+SECTION 5 — GALLERY
+==================================================
+
+VERY IMPORTANT SECTION.
+
+Create a premium immersive gallery.
+
+Style:
+- masonry layout
+- cinematic imagery
+- large visuals
+- rounded corners
+- hover zoom effects
+- lazy loading
+- fullscreen modal viewer
+
+Focus heavily on:
+- greenery
+- pathways
+- architecture
+- tropical ambience
+- outdoor seating
+- Kerala atmosphere
+
+The gallery should emotionally sell the stay.
+
+==================================================
+SECTION 6 — ROOM SHOWCASE
+==================================================
+
+Elegant room cards.
+
+Include:
+- room images
+- room names
+- occupancy
+- amenities
+- CTA button
+
+Room Types:
+- Double Room with Air Conditioning
+- Standard Double Room with Fan
+- Deluxe Triple Room
+
+Cards should feel:
+premium,
+minimal,
+editorial,
+luxury hospitality inspired.
+
+==================================================
+SECTION 7 — EXPLORE KOCHI
+==================================================
+
+Beautiful destination-inspired section.
+
+Heading:
+“Explore Kochi”
+
+Display elegant cards for:
+- Lulu Mall
+- Edappally Metro
+- Kerala Museum
+- Fort Kochi
+- Marine Drive
+- Cochin International Airport
+
+Use:
+- subtle Kerala-themed illustration accents
+- modern card layouts
+- distance indicators
+
+This section should communicate:
+“peaceful stay + city convenience.”
+
+==================================================
+SECTION 8 — HOST SECTION
+==================================================
+
+Create a warm boutique hospitality section.
+
+Heading:
+“Hosted by Francis Xavier”
+
+Include:
+- circular host image
+- short welcome message
+- mention morning yoga sessions
+- mention Kerala hospitality warmth
+
+This section should feel:
+human,
+personal,
+warm,
+authentic.
+
+==================================================
+SECTION 9 — TESTIMONIALS
+==================================================
+
+Elegant testimonial carousel.
+
+Use:
+- soft card shadows
+- guest review snippets
+- premium typography
+- animated transitions
+
+Highlight:
+- excellent location
+- peaceful atmosphere
+- greenery
+- family comfort
+
+==================================================
+SECTION 10 — FINAL CTA
+==================================================
+
+Large emotional closing section.
+
+Background:
+darkened tropical image.
+
+Heading:
+“Experience Calm in the Heart of the City”
+
+Subheading:
+“Traditional Kerala hospitality surrounded by lush greenery and connected to the vibrant spirit of Kochi.”
+
+Buttons:
+- WhatsApp Inquiry
+- Book Your Stay
+
+Add ambient floating elements.
+
+==================================================
+FOOTER
+==================================================
+
+Elegant luxury-style footer.
+
+Include:
+- logo
+- short brand description
+- quick links
+- contact info
+- WhatsApp
+- location
+- social icons
+- Kerala-inspired divider artwork
+
+Use dark green background with warm beige text.
+
+==================================================
+ANIMATIONS
+==================================================
+
+Use Framer Motion heavily but elegantly.
+
+Animations should feel:
+- smooth
+- calm
+- premium
+- cinematic
+
+Use:
+- fade-up transitions
+- staggered reveals
+- soft hover zooms
+- parallax tropical elements
+- smooth scrolling
+- floating foliage movement
+
+DO NOT:
+- use flashy animations
+- overdo motion
+- make it distracting
+
+==================================================
+RESPONSIVENESS
+==================================================
+
+The mobile experience is EXTREMELY important.
+
+The website should feel:
+- immersive
+- premium
+- app-like on mobile
+
+Optimize:
+- typography scaling
+- image layouts
+- touch interactions
+- mobile navigation
+
+==================================================
+OVERALL CREATIVE DIRECTION
+==================================================
+
+The final result should feel like a cross between:
+- a boutique Kerala heritage resort
+- a luxury tropical retreat
+- a modern editorial travel experience
+- authentic Kerala cultural elegance
+
+The website should emotionally make visitors feel:
+peaceful,
+immersed,
+curious,
+and welcomed.
+
+The overall vibe:
+“Traditional soul. Modern comfort. Tropical calm.”
+
+Make the final result visually breathtaking and emotionally immersive.
